@@ -54,3 +54,10 @@
   from = "/home"
   to = "/"
   status = 301
+
+# Test: send the .html address to the clean address
+[[redirects]]
+  from = "/press-speaking.html"
+  to = "/press-speaking"
+  status = 301
+  force = true
