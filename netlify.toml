@@ -54,3 +54,262 @@
   from = "/home"
   to = "/"
   status = 301
+
+# Send every .html address to its clean address (matches canonicals and sitemap)
+[[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/brand-voice-guidelines.html"
+  to = "/blog/brand-voice-guidelines"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/curiosity-competitive-advantage.html"
+  to = "/blog/curiosity-competitive-advantage"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/customer-testimonials-marketing.html"
+  to = "/blog/customer-testimonials-marketing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/featured-support-local-businesses-2025.html"
+  to = "/blog/featured-support-local-businesses-2025"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/fractional-cmo-vs-full-time-hire-vs-hourly.html"
+  to = "/blog/fractional-cmo-vs-full-time-hire-vs-hourly"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/greenway-health-case-study.html"
+  to = "/blog/greenway-health-case-study"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/gtm-strategy-frameworks.html"
+  to = "/blog/gtm-strategy-frameworks"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/health-tech-awareness-to-action.html"
+  to = "/blog/health-tech-awareness-to-action"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/health-tech-startups-stall-at-the-buyer.html"
+  to = "/blog/health-tech-startups-stall-at-the-buyer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/healthcare-equity-inclusive-storytelling.html"
+  to = "/blog/healthcare-equity-inclusive-storytelling"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/hidden-cost-outdated-marketing-eyecare.html"
+  to = "/blog/hidden-cost-outdated-marketing-eyecare"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/hourly-marketing-consultant.html"
+  to = "/blog/hourly-marketing-consultant"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/idea-to-execution.html"
+  to = "/blog/idea-to-execution"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/index.html"
+  to = "/blog/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/marketing-consulting-smbs.html"
+  to = "/blog/marketing-consulting-smbs"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/patient-as-consumer-strategy.html"
+  to = "/blog/patient-as-consumer-strategy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/personalized-marketing-strategies.html"
+  to = "/blog/personalized-marketing-strategies"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/pitch-deck-not-landing.html"
+  to = "/blog/pitch-deck-not-landing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/positioning-vs-messaging.html"
+  to = "/blog/positioning-vs-messaging"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/product-marketing-documents.html"
+  to = "/blog/product-marketing-documents"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/ship-turner.html"
+  to = "/blog/ship-turner"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/startup-competitive-analysis.html"
+  to = "/blog/startup-competitive-analysis"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/timeless-power-of-storytelling.html"
+  to = "/blog/timeless-power-of-storytelling"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/website-messaging-mistakes.html"
+  to = "/blog/website-messaging-mistakes"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fractional-cmo.html"
+  to = "/fractional-cmo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/go-to-market-consultation.html"
+  to = "/go-to-market-consultation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/marketing-consultant-boston.html"
+  to = "/marketing-consultant-boston"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/marketing-consultant-rhode-island.html"
+  to = "/marketing-consultant-rhode-island"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/messaging-positioning-review.html"
+  to = "/messaging-positioning-review"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pick-my-brain.html"
+  to = "/pick-my-brain"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pitch-deck-review.html"
+  to = "/pitch-deck-review"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/press-speaking.html"
+  to = "/press-speaking"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services.html"
+  to = "/services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/brand-voice.html"
+  to = "/services/brand-voice"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/competitive-intelligence.html"
+  to = "/services/competitive-intelligence"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/content-strategy.html"
+  to = "/services/content-strategy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/go-to-market.html"
+  to = "/services/go-to-market"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/healthcare-entry.html"
+  to = "/services/healthcare-entry"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/messaging-positioning.html"
+  to = "/services/messaging-positioning"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/website-messaging-review.html"
+  to = "/website-messaging-review"
+  status = 301
+  force = true
